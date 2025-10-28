@@ -1,0 +1,139 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+ul,ol{
+    list-style: none;
+}
+h1,h2,h3,h4,h5,h6,p,span,ul,ol{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: var(--font-family);
+}
+.btn{
+    padding: 15px 43px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    border-radius: 20px;
+    
+}
+.btn span{
+    margin-left: 11px;
+}
+
+.btn.btn-primary{
+    background-color: var(--primaryColor);
+    color: white;
+    border-color: var(--primaryColor);
+   margin-right: 12px;
+}
+
+.btn.btn-outline{
+    border: 1px solid black;
+    color: inherit;
+    padding: 16px 18px;
+}
+#myNav a{
+    padding: 18px 22px 5px;
+    border-bottom:1px solid transparent;
+    color: var(--secondaryColor);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    text-transform: uppercase;
+}
+#myNav a:hover,
+#myNav a.active{
+    border-color: var(--secondaryColor);
+
+}
+#banner{
+    padding: 56px 0 155px;
+  
+}
+#banner h4{
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--secondaryColor);
+}
+#banner h1{
+   font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: var(--secondaryColor);
+    margin: 15px 0 25px;
+}
+#banner p{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%;
+    color: var(--secondaryColor);
+   
+}
+#banner .btn-warning {
+    text-decoration: none !important;
+    border: none;
+    outline: none;
+}
+
+
+
+@media (min-width:320px) and (max-width:1399px){
+  #bannertext {
+    padding: 60px 0 144px;
+  background-image: url('https://uploads.onecompiler.io/4352hmwa4/442vkju5z/Rectangle%2049.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  }
+  
+ 
+
+
+#bannertext .text-end {
+  text-align: right;
+}
+
+#bannertext img {
+  width: 100%;
+  max-width: 900px;
+  margin: auto;
+  display: block;
+}
+#bannertext h1.menu {
+  font-weight: 700;
+  font-size: 64px;
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+  #bannertext p.menu {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 180%;
+  color: var(--text-color);
+  margin-bottom: 30px;
+}
+  #bannertext button {
+  padding: 8px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-left: 5px;
+}
+
+
+
+
+}
+
+section{
+  margin-top: 100px;
+}
